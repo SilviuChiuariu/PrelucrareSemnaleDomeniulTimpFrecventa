@@ -1,0 +1,5 @@
+[OnFrequencyPanel]
+Class="Function"
+Prototype="int OnFrequencyPanel(int panel, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\Frequency.c:3:17"
+

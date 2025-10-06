@@ -1,0 +1,160 @@
+[main]
+Class="Function"
+Prototype="int main(int argc, char *argv[]);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:68:5"
+
+[OnLoadButtonCB]
+Class="Function"
+Prototype="int OnLoadButtonCB(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:103:17"
+
+[OnMainPanell]
+Class="Function"
+Prototype="int OnMainPanell(int panel, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:163:17"
+
+[Exit]
+Class="Function"
+Prototype="int Exit(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:176:17"
+
+[OnFilterTypeChanged]
+Class="Function"
+Prototype="int OnFilterTypeChanged(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:188:17"
+
+[OnAplicaButtonCB]
+Class="Function"
+Prototype="int OnAplicaButtonCB(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:207:17"
+
+[OnPrev]
+Class="Function"
+Prototype="int OnPrev(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:227:17"
+
+[OnNext]
+Class="Function"
+Prototype="int OnNext(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:240:17"
+
+[OnSkeKurtButtonCB]
+Class="Function"
+Prototype="int OnSkeKurtButtonCB(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:254:17"
+
+[OnAnvelopaButtonCB]
+Class="Function"
+Prototype="int OnAnvelopaButtonCB(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:274:17"
+
+[OnSwitchPanelCB]
+Class="Function"
+Prototype="int OnSwitchPanelCB(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:309:17"
+
+[OnFrequencyPanel]
+Class="Function"
+Prototype="int OnFrequencyPanel(int panel, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:331:17"
+
+[OnSpectruButton]
+Class="Function"
+Prototype="int OnSpectruButton(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:349:17"
+
+[OnInterval]
+Class="Function"
+Prototype="int OnInterval(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:393:17"
+
+[OnFilterButton]
+Class="Function"
+Prototype="int OnFilterButton(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:502:17"
+
+[GetMinValue]
+Class="Function"
+Prototype="double GetMinValue(double *data, int n);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:609:8"
+
+[GetMaxValue]
+Class="Function"
+Prototype="double GetMaxValue(double *data, int n);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:621:8"
+
+[GetMinIndex]
+Class="Function"
+Prototype="int GetMinIndex(double *data, int n);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:633:5"
+
+[GetMaxIndex]
+Class="Function"
+Prototype="int GetMaxIndex(double *data, int n);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:649:5"
+
+[CalculateDispersion]
+Class="Function"
+Prototype="double CalculateDispersion(double *data, int n);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:665:8"
+
+[CountZeroCrossings]
+Class="Function"
+Prototype="int CountZeroCrossings(double *data, int n);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:679:5"
+
+[CalculateHistogram]
+Class="Function"
+Prototype="void CalculateHistogram(double *data, int n, int *bins, int binCount, double min, double max);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:694:6"
+
+[PlotHistogram]
+Class="Function"
+Prototype="void PlotHistogram(int panel, int control, int *bins, int binCount, double min, double max);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:719:6"
+
+[ApplyMovingAverageFilter]
+Class="Function"
+Prototype="void ApplyMovingAverageFilter(double *input, double *output, int n, int windowSize);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:739:6"
+
+[ApplyFirstOrderFilter]
+Class="Function"
+Prototype="void ApplyFirstOrderFilter(double *input, double *output, int n, double alpha);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:760:6"
+
+[ApplyDerivative]
+Class="Function"
+Prototype="void ApplyDerivative(double *input, double *output, int n);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:772:6"
+
+[FreeMemoryResources]
+Class="Function"
+Prototype="void FreeMemoryResources();"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:782:6"
+
+[CheckFileExists]
+Class="Function"
+Prototype="int CheckFileExists(const char *filename);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:790:5"
+
+[ProcessAndDisplayData]
+Class="Function"
+Prototype="void ProcessAndDisplayData(int panel);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:800:6"
+
+[SaveGraph]
+Class="Function"
+Prototype="void SaveGraph(char *fileName, int panel, int bitmapID, const char *path, int name_graph);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:905:6"
+
+[ComputePowerSpectrum]
+Class="Function"
+Prototype="int ComputePowerSpectrum(double inputArray[], unsigned int numberOfElements, double samplingRate, double convertedSpectrum[], double *frequencyInterval, double *powerPeak, double *freqPeak);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:925:5"
+
+[GenerateEquiRippleBPF]
+Class="Function"
+Prototype="int GenerateEquiRippleBPF(double lowFreq, double highFreq, double sampleRate, int numCoef, double coeff[]);"
+SourceLocation="c:\Users\sylvester\APD-Proiect Chiuariu Silviu\APD\PRUirC.c:947:5"
+
